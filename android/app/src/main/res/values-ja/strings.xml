@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">我慢した？</string>
+    <string name="widget_description">ホーム画面で継続日数と節約額をひと目で確認できます</string>
+</resources>
